@@ -27,6 +27,7 @@
     "expo-task-manager": "~57.0.19",
     "expo-three": "^8.0.0",
     "expo-web-browser": "~57.0.2",
+    "lightningcss": "1.28.0",
     "nativewind": "^5.0.0-preview.4",
     "react": "19.2.3",
     "react-dom": "19.2.3",
@@ -46,6 +47,15 @@
     "react-native-worklets": "0.10.1",
     "three": "0.162.0"
   },
+  "overrides": {
+    "expo-three": {
+      "three": "$three"
+    },
+    "lightningcss": "1.28.0"
+  },
+  "resolutions": {
+    "lightningcss": "1.28.0"
+  },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
     "@types/react": "~19.2.2",
@@ -61,9 +71,6 @@
     "ios": "expo run:ios",
     "web": "expo start --web",
     "lint": "expo lint"
-  },
-  "resolutions": {
-    "lightningcss": "1.30.1"
   },
   "private": true
 }
