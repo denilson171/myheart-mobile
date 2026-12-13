@@ -1,6 +1,6 @@
 import { fetch } from "expo/fetch";
 
-const BASE_URL = "http://10.2.143.76:3000/api";
+const BASE_URL = "http://192.168.100.153:3000/api";
 
 export const apiService = {
   async post<T>(endpoint: string, body: Record<string, any>): Promise<T> {
